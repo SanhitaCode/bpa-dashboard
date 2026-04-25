@@ -1,0 +1,115 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+        
+        <div class="text-center mb-5 fade-in">
+            <h2 class="fw-bold">Process Inference Engine</h2>
+            <p class="text-muted">Enter process parameters below to receive instant ML-driven automation recommendations.</p>
+        </div>
+
+        {% if error %}
+        <div class="alert alert-danger shadow-sm border-0 alert-dismissible fade show mb-4" role="alert">
+            <strong>Error:</strong> {{ error }}
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+        {% endif %}
+
+        {% if result %}
+        <div class="card mb-5 border-0 shadow-sm glass-panel slide-up">
+            <div class="card-body p-4 text-center">
+                <h4 class="text-{{ result.color }} fw-bold mb-3">
+                    Status: {{ result.status }}
+                </h4>
+                <div class="display-6 fw-bold mb-2">Priority Score: {{ result.score }}/100</div>
+                <p class="lead mb-0 text-muted">{{ result.message }}</p>
+                <div class="progress mt-4" style="height: 10px;">
+                    <div class="progress-bar bg-{{ result.color }}" role="progressbar" style="width: {{ result.score }}%;" aria-valuenow="{{ result.score }}" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+            </div>
+        </div>
+        {% endif %}
+
+        <div class="card border-0 shadow-sm form-card slide-up" style="animation-delay: 0.1s;">
+            <div class="card-body p-5">
+                <form action="/predict" method="POST">
+                    
+                    <h5 class="fw-bold mb-4 text-primary">Categorical Inputs</h5>
+                    <div class="row g-3 mb-4">
+                        <div class="col-md-4">
+                            <label class="form-label fw-semibold">Department</label>
+                            <select name="department" class="form-select custom-input" required>
+                                <option value="" selected disabled>Select...</option>
+                                <option value="HR">HR</option>
+                                <option value="Finance">Finance</option>
+                                <option value="Operations">Operations</option>
+                                <option value="IT">IT</option>
+                                <option value="Sales">Sales</option>
+                            </select>
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label fw-semibold">Process Type</label>
+                            <select name="process_type" class="form-select custom-input" required>
+                                <option value="" selected disabled>Select...</option>
+                                <option value="Approval">Approval</option>
+                                <option value="Data Entry">Data Entry</option>
+                                <option value="Reporting">Reporting</option>
+                                <option value="Onboarding">Onboarding</option>
+                                <option value="Invoicing">Invoicing</option>
+                            </select>
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label fw-semibold">Priority</label>
+                            <select name="priority" class="form-select custom-input" required>
+                                <option value="" selected disabled>Select...</option>
+                                <option value="Low">Low</option>
+                                <option value="Medium">Medium</option>
+                                <option value="High">High</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <hr class="text-muted opacity-25">
+
+                    <h5 class="fw-bold mb-4 text-primary mt-4">Numerical Metrics</h5>
+                    <div class="row g-4 mb-4">
+                        <div class="col-md-6">
+                            <label class="form-label fw-semibold">Number of Steps <small class="text-muted">(1-20)</small></label>
+                            <input type="number" name="num_steps" class="form-control custom-input" min="1" max="20" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-semibold">Resources Assigned <small class="text-muted">(1-10)</small></label>
+                            <input type="number" name="resources_assigned" class="form-control custom-input" min="1" max="10" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-semibold">Time Taken (Hours)</label>
+                            <input type="number" step="0.1" name="time_taken_hrs" class="form-control custom-input" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-semibold">Error Rate <small class="text-muted">(0.0 - 0.5)</small></label>
+                            <input type="number" step="0.01" name="error_rate" class="form-control custom-input" min="0.0" max="0.5" required>
+                        </div>
+                        <div class="col-md-12">
+                            <label class="form-label fw-semibold">Repetition Score <small class="text-muted">(0.0 - 1.0)</small></label>
+                            <input type="number" step="0.01" name="repetition_score" class="form-control custom-input" min="0.0" max="1.0" required>
+                            <div class="form-text">Higher scores indicate the process consists of highly repetitive tasks.</div>
+                        </div>
+                    </div>
+
+                    <div class="d-grid mt-5">
+                        <button type="submit" class="btn btn-primary btn-lg fw-bold submit-btn py-3">
+                            Analyze & Predict
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-arrow-right-short ms-2" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/>
+                            </svg>
+                        </button>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+
+    </div>
+</div>
+{% endblock %}

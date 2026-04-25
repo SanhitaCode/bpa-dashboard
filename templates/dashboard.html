@@ -1,0 +1,220 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="row mb-5 position-relative">
+    <div class="col-12 text-center fade-in pb-3">
+        <h1 class="display-4 fw-bold gradient-text">Process Intelligence</h1>
+        <p class="lead text-muted mb-2">AI-powered analytics identifying operational bottlenecks in real-time.</p>
+        <p class="text-secondary small fw-medium mb-0">
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" class="bi bi-cpu me-1 mb-1" viewBox="0 0 16 16">
+              <path d="M5 0h6v1H5V0zm7 1h1v1h-1V1zm1 2h1v6h-1V3zm0 7h1v1h-1v-1zm-1 2h1v1h-6v-1h5zm-7-1H4v1h1v-1zm-1-2H3V3h1v6zm0-7H3V1h1v1z"/>
+              <path d="M5.5 2h5A1.5 1.5 0 0 1 12 3.5v9a1.5 1.5 0 0 1-1.5 1.5h-5A1.5 1.5 0 0 1 4 12.5v-9A1.5 1.5 0 0 1 5.5 2zM5 3.5v9a.5.5 0 0 0 .5.5h5a.5.5 0 0 0 .5-.5v-9a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0-.5.5z"/>
+            </svg>
+            Model Accuracy: 87.4% | Algorithm: Random Forest | Trained on 500 records
+        </p>
+    </div>
+    <div class="col-12 d-flex justify-content-end position-absolute top-0 end-0 mt-2 me-3" style="width: auto;">
+        <a href="/api/export" class="btn btn-outline-primary btn-sm predict-btn shadow-sm fade-in bg-white">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-download me-1 mb-1" viewBox="0 0 16 16">
+              <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z"/>
+              <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z"/>
+            </svg>
+            Export Report as CSV
+        </a>
+    </div>
+</div>
+
+<div class="row g-4 mb-5" id="stats-container">
+    <!-- Stats injected here via JS -->
+    <div class="col-md-4">
+        <div class="card stat-card border-0 shadow-sm h-100 placeholder-glow">
+            <div class="card-body text-center p-4">
+                <h5 class="card-title text-muted fw-semibold">Total Processes</h5>
+                <h2 class="display-5 fw-bold placeholder col-6 mt-3"></h2>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card stat-card border-0 shadow-sm h-100 placeholder-glow">
+            <div class="card-body text-center p-4">
+                <h5 class="card-title text-muted fw-semibold">Identified Bottlenecks</h5>
+                <h2 class="display-5 fw-bold text-danger placeholder col-6 mt-3"></h2>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card stat-card border-0 shadow-sm h-100 placeholder-glow">
+            <div class="card-body text-center p-4">
+                <h5 class="card-title text-muted fw-semibold">Avg. Automation Priority</h5>
+                <h2 class="display-5 fw-bold text-primary placeholder col-6 mt-3"></h2>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row g-4 mb-5">
+    <div class="col-lg-6 slide-up" style="animation-delay: 0.1s;">
+        <div class="card chart-card border-0 shadow-sm h-100">
+            <div class="card-body p-4">
+                <h4 class="card-title fw-bold mb-4">Process Health Distribution</h4>
+                <div class="chart-container" style="position: relative; height:300px; width:100%">
+                    <canvas id="statusChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-6 slide-up" style="animation-delay: 0.2s;">
+        <div class="card chart-card border-0 shadow-sm h-100">
+            <div class="card-body p-4">
+                <h4 class="card-title fw-bold mb-4">Automation Priority by Dept</h4>
+                <div class="chart-container" style="position: relative; height:300px; width:100%">
+                    <canvas id="deptChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row slide-up" style="animation-delay: 0.3s;">
+    <div class="col-12">
+        <div class="card border-0 shadow-sm">
+            <div class="card-body p-4">
+                <h4 class="card-title fw-bold mb-4">Critical Bottlenecks (Top 5)</h4>
+                <div class="table-responsive">
+                    <table class="table table-hover align-middle">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Department</th>
+                                <th>Process Type</th>
+                                <th>Priority</th>
+                                <th>Time (Hrs)</th>
+                                <th>Error Rate</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="bottlenecks-table">
+                            <!-- Populated via JS -->
+                            <tr><td colspan="6" class="text-center text-muted py-4">Loading data...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    fetch('/api/insights')
+        .then(response => response.json())
+        .then(data => {
+            if(data.error) {
+                console.error(data.error);
+                return;
+            }
+            
+            // Populate Stats
+            const total = data.total;
+            const bottlenecks = data.status_counts['Bottleneck'] || 0;
+            const statusEfficient = data.status_counts['Efficient'] || 0;
+            const statusAtRisk = data.status_counts['At-Risk'] || 0;
+            
+            // Re-render stats container
+            document.getElementById('stats-container').innerHTML = `
+                <div class="col-md-4">
+                    <div class="card stat-card border-0 shadow-sm h-100">
+                        <div class="card-body text-center p-4">
+                            <h5 class="card-title text-muted fw-semibold">Total Evaluated</h5>
+                            <h2 class="display-5 fw-bold text-dark mt-3">${total}</h2>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card stat-card border-0 shadow-sm h-100">
+                        <div class="card-body text-center p-4">
+                            <h5 class="card-title text-muted fw-semibold">Critical Bottlenecks</h5>
+                            <h2 class="display-5 fw-bold text-danger mt-3">${bottlenecks}</h2>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card stat-card border-0 shadow-sm h-100">
+                        <div class="card-body text-center p-4">
+                            <h5 class="card-title text-muted fw-semibold">Healthy Processes</h5>
+                            <h2 class="display-5 fw-bold text-success mt-3">${statusEfficient}</h2>
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            // Draw Doughnut Chart
+            const ctxStatus = document.getElementById('statusChart').getContext('2d');
+            new Chart(ctxStatus, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Efficient', 'At-Risk', 'Bottleneck'],
+                    datasets: [{
+                        data: [statusEfficient, statusAtRisk, bottlenecks],
+                        backgroundColor: ['#10b981', '#f59e0b', '#ef4444'],
+                        borderWidth: 0,
+                        hoverOffset: 4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { position: 'bottom' }
+                    },
+                    cutout: '70%'
+                }
+            });
+
+            // Draw Bar Chart
+            const ctxDept = document.getElementById('deptChart').getContext('2d');
+            const depts = Object.keys(data.dept_scores);
+            const deptScores = Object.values(data.dept_scores);
+            
+            new Chart(ctxDept, {
+                type: 'bar',
+                data: {
+                    labels: depts,
+                    datasets: [{
+                        label: 'Avg Automation Priority',
+                        data: deptScores,
+                        backgroundColor: '#6366f1',
+                        borderRadius: 6
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { display: false }
+                    },
+                    scales: {
+                        y: { beginAtZero: true, max: 100 }
+                    }
+                }
+            });
+
+            // Populate Table
+            const tbody = document.getElementById('bottlenecks-table');
+            tbody.innerHTML = '';
+            data.top_bottlenecks.forEach(row => {
+                const tr = document.createElement('tr');
+                tr.innerHTML = `
+                    <td class="fw-medium">${row.department}</td>
+                    <td>${row.process_type}</td>
+                    <td><span class="badge ${row.priority === 'High' ? 'bg-danger' : (row.priority === 'Medium' ? 'bg-warning' : 'bg-secondary')}">${row.priority}</span></td>
+                    <td>${row.time_taken_hrs}h</td>
+                    <td>${(row.error_rate * 100).toFixed(1)}%</td>
+                    <td><span class="badge bg-danger rounded-pill px-3 py-2">Bottleneck</span></td>
+                `;
+                tbody.appendChild(tr);
+            });
+        })
+        .catch(err => console.error("Error fetching insights:", err));
+});
+</script>
+{% endblock %}

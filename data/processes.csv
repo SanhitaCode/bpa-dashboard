@@ -1,0 +1,501 @@
+department,process_type,priority,num_steps,resources_assigned,time_taken_hrs,error_rate,repetition_score,status
+IT,Onboarding,High,12,5,8.45,0.116,0.02,Efficient
+Sales,Approval,Medium,17,3,10.72,0.141,0.97,Efficient
+Operations,Invoicing,Medium,8,2,7.01,0.402,0.25,Efficient
+Sales,Reporting,High,11,2,13.54,0.465,0.68,At-Risk
+Sales,Reporting,High,3,3,30.39,0.203,0.71,Bottleneck
+Finance,Approval,Low,6,2,21.02,0.453,0.61,At-Risk
+Operations,Onboarding,Medium,9,4,8.59,0.161,0.31,Efficient
+Operations,Onboarding,Medium,6,2,35.17,0.238,0.27,At-Risk
+Operations,Invoicing,Medium,9,10,35.24,0.113,0.6,Efficient
+Sales,Approval,High,7,9,34.89,0.32,0.87,Bottleneck
+IT,Reporting,High,9,2,9.93,0.489,0.95,At-Risk
+Operations,Onboarding,High,18,9,18.32,0.302,0.11,Bottleneck
+Sales,Approval,Medium,12,6,39.41,0.179,0.15,Bottleneck
+Finance,Onboarding,Low,8,1,30.99,0.324,0.94,Bottleneck
+IT,Onboarding,High,8,4,1.57,0.061,0.74,Efficient
+Finance,Reporting,High,18,1,3.08,0.444,0.88,Bottleneck
+IT,Data Entry,Low,20,6,18.83,0.252,0.2,Bottleneck
+Sales,Invoicing,High,15,4,36.41,0.225,0.59,Bottleneck
+HR,Invoicing,High,7,3,21.78,0.293,0.7,Bottleneck
+IT,Reporting,Medium,11,3,20.16,0.312,0.68,Bottleneck
+Finance,Onboarding,Medium,20,9,4.67,0.036,0.41,Efficient
+Sales,Approval,Medium,16,6,26.44,0.341,0.02,Bottleneck
+IT,Onboarding,Low,4,9,32.97,0.121,0.58,Efficient
+HR,Reporting,Medium,6,5,15.53,0.357,0.25,At-Risk
+HR,Invoicing,High,3,2,31.14,0.411,0.45,Bottleneck
+Operations,Onboarding,Low,9,8,38.6,0.402,0.96,Bottleneck
+Operations,Invoicing,Medium,10,5,8.55,0.276,0.4,Efficient
+Finance,Approval,Medium,14,2,21.17,0.26,0.84,Bottleneck
+IT,Invoicing,Medium,11,4,11.84,0.071,0.19,Efficient
+IT,Invoicing,High,18,9,31.82,0.388,0.67,Bottleneck
+Operations,Data Entry,Medium,12,4,23.31,0.136,0.98,At-Risk
+IT,Data Entry,Medium,12,4,25.57,0.248,0.1,Bottleneck
+IT,Data Entry,High,13,2,32.02,0.142,0.01,At-Risk
+HR,Invoicing,Medium,13,6,16.14,0.067,0.43,At-Risk
+Operations,Reporting,Medium,19,2,36.65,0.315,0.09,Bottleneck
+Sales,Invoicing,Medium,19,7,21.55,0.027,0.75,At-Risk
+Operations,Reporting,Low,14,3,6.74,0.374,0.91,At-Risk
+Sales,Reporting,Low,4,3,27.99,0.159,0.43,At-Risk
+HR,Data Entry,Medium,13,5,31.83,0.0,0.26,At-Risk
+Finance,Onboarding,Medium,8,3,13.01,0.256,0.43,Efficient
+IT,Approval,High,19,2,34.36,0.023,0.72,Bottleneck
+HR,Data Entry,Medium,12,10,36.29,0.138,0.01,At-Risk
+IT,Data Entry,Medium,18,9,11.44,0.353,0.59,At-Risk
+Finance,Onboarding,Medium,6,2,39.35,0.031,0.61,Efficient
+Finance,Approval,Low,18,2,6.06,0.42,0.64,At-Risk
+HR,Invoicing,Medium,19,8,8.48,0.002,0.24,Efficient
+Finance,Invoicing,Low,5,9,7.78,0.123,0.71,Efficient
+Sales,Data Entry,High,9,7,35.81,0.37,0.09,Bottleneck
+Finance,Approval,Low,3,3,26.34,0.158,0.2,At-Risk
+IT,Data Entry,Medium,10,9,6.51,0.051,0.88,Efficient
+IT,Reporting,Low,19,3,17.89,0.18,0.74,Bottleneck
+IT,Data Entry,High,3,5,24.8,0.135,0.01,At-Risk
+IT,Data Entry,Medium,15,9,3.8,0.421,0.25,At-Risk
+Sales,Invoicing,Medium,1,3,35.36,0.157,0.21,At-Risk
+Operations,Invoicing,Low,7,7,32.24,0.394,0.27,At-Risk
+HR,Invoicing,High,12,1,20.46,0.446,0.25,Bottleneck
+IT,Reporting,Medium,17,4,38.7,0.217,0.06,Bottleneck
+Finance,Invoicing,High,20,4,17.0,0.455,0.46,Bottleneck
+IT,Approval,Medium,5,7,39.37,0.189,0.73,Bottleneck
+Finance,Onboarding,Low,4,8,26.88,0.482,0.61,At-Risk
+Finance,Approval,Low,12,1,25.57,0.045,0.67,At-Risk
+IT,Approval,Medium,20,5,7.06,0.344,0.08,At-Risk
+Sales,Invoicing,Medium,18,7,35.34,0.247,0.95,Bottleneck
+Finance,Onboarding,Low,17,4,17.39,0.194,0.84,Bottleneck
+Finance,Onboarding,High,19,4,6.91,0.316,0.81,Bottleneck
+IT,Onboarding,Medium,9,4,1.0,0.352,0.82,At-Risk
+Finance,Reporting,Medium,4,6,22.61,0.002,0.93,At-Risk
+Finance,Invoicing,Medium,2,7,21.33,0.083,0.54,Efficient
+IT,Onboarding,Medium,4,2,28.91,0.357,0.2,At-Risk
+IT,Reporting,Medium,2,5,35.67,0.333,0.62,At-Risk
+HR,Data Entry,Low,15,4,3.64,0.483,0.74,At-Risk
+Sales,Data Entry,Low,2,3,29.39,0.381,0.74,Bottleneck
+Sales,Reporting,High,4,7,7.9,0.475,0.52,At-Risk
+Finance,Reporting,High,6,6,34.4,0.351,0.07,Bottleneck
+Sales,Invoicing,Medium,7,7,32.85,0.149,0.37,Efficient
+Finance,Invoicing,Medium,10,5,21.86,0.053,0.92,At-Risk
+HR,Data Entry,Medium,19,6,28.55,0.391,0.58,Bottleneck
+IT,Onboarding,Medium,19,5,12.92,0.322,0.54,At-Risk
+IT,Data Entry,Low,12,7,19.11,0.024,0.27,At-Risk
+IT,Onboarding,Low,3,2,32.95,0.18,0.37,At-Risk
+Sales,Onboarding,High,13,5,18.64,0.478,0.9,Bottleneck
+HR,Invoicing,Medium,18,6,14.63,0.25,0.67,At-Risk
+Sales,Approval,Low,8,6,20.02,0.216,0.79,Bottleneck
+Sales,Approval,Medium,15,5,33.22,0.229,0.45,Bottleneck
+HR,Reporting,Medium,1,10,13.74,0.104,0.63,Efficient
+HR,Invoicing,Medium,3,7,7.36,0.184,0.25,Efficient
+HR,Onboarding,Low,8,10,28.62,0.185,0.71,Bottleneck
+HR,Approval,Low,4,8,33.13,0.026,0.43,Efficient
+IT,Onboarding,High,16,7,4.48,0.384,0.44,At-Risk
+Operations,Approval,Low,10,5,9.98,0.208,0.65,Efficient
+Operations,Approval,Medium,12,1,6.11,0.411,0.94,At-Risk
+HR,Approval,Medium,14,5,14.24,0.425,0.06,At-Risk
+Operations,Invoicing,Low,14,10,18.29,0.106,0.82,At-Risk
+Operations,Data Entry,Medium,2,2,30.08,0.329,0.29,At-Risk
+HR,Onboarding,High,5,5,26.22,0.236,0.44,Bottleneck
+Operations,Invoicing,High,5,5,25.03,0.44,0.02,Bottleneck
+Sales,Invoicing,High,6,2,14.42,0.108,0.3,Efficient
+Finance,Invoicing,Medium,13,5,33.74,0.339,0.5,Bottleneck
+Finance,Invoicing,Medium,9,4,19.12,0.304,0.06,At-Risk
+HR,Invoicing,Medium,15,1,39.17,0.148,0.49,At-Risk
+IT,Reporting,Medium,14,3,25.55,0.068,0.93,At-Risk
+HR,Onboarding,High,7,1,5.49,0.326,0.11,At-Risk
+IT,Invoicing,Low,20,5,27.21,0.369,0.76,Bottleneck
+Finance,Onboarding,Low,2,4,13.34,0.158,0.41,Efficient
+HR,Reporting,Medium,7,7,27.61,0.322,0.66,At-Risk
+Sales,Reporting,Low,6,5,3.25,0.198,0.26,Efficient
+Operations,Onboarding,Low,17,10,7.41,0.357,0.16,At-Risk
+IT,Approval,Medium,2,4,34.3,0.1,0.16,Efficient
+Operations,Data Entry,Medium,3,2,9.47,0.445,0.07,Efficient
+Operations,Approval,High,5,4,33.56,0.144,0.19,At-Risk
+HR,Approval,High,5,2,11.53,0.184,0.66,At-Risk
+Operations,Approval,Medium,1,8,25.89,0.029,0.88,At-Risk
+Sales,Invoicing,Medium,8,3,27.92,0.056,0.81,At-Risk
+Operations,Reporting,Medium,12,9,20.75,0.258,0.69,Bottleneck
+HR,Approval,Medium,4,4,12.56,0.134,0.11,Efficient
+Sales,Reporting,Medium,13,6,8.9,0.418,0.29,At-Risk
+Finance,Onboarding,Medium,15,10,1.81,0.007,0.31,Efficient
+Operations,Data Entry,Medium,11,5,12.51,0.19,0.25,At-Risk
+HR,Onboarding,Medium,10,10,26.3,0.169,0.52,At-Risk
+Finance,Onboarding,Medium,3,1,37.56,0.01,0.54,Efficient
+Finance,Invoicing,Medium,14,9,34.91,0.062,0.36,At-Risk
+IT,Data Entry,High,16,1,30.76,0.207,0.35,Bottleneck
+Sales,Onboarding,High,10,8,31.64,0.246,0.83,Bottleneck
+Operations,Onboarding,Low,10,9,26.77,0.202,0.79,Bottleneck
+HR,Data Entry,High,12,9,10.78,0.265,0.31,At-Risk
+IT,Data Entry,Medium,9,1,36.33,0.298,0.91,Bottleneck
+Sales,Onboarding,High,1,2,26.99,0.005,0.95,At-Risk
+IT,Data Entry,High,5,1,22.64,0.232,0.33,Bottleneck
+Sales,Onboarding,Medium,20,10,4.88,0.482,0.35,At-Risk
+Sales,Onboarding,Low,8,2,18.16,0.26,0.51,At-Risk
+Operations,Invoicing,Medium,11,10,18.68,0.339,0.94,Bottleneck
+Sales,Approval,Medium,12,8,34.65,0.156,0.88,Bottleneck
+IT,Onboarding,Medium,1,5,22.09,0.387,0.1,At-Risk
+Sales,Reporting,Medium,20,7,15.53,0.386,0.39,Bottleneck
+Operations,Approval,Low,11,2,39.08,0.261,0.55,Bottleneck
+Operations,Approval,High,5,8,4.87,0.488,0.5,At-Risk
+IT,Approval,High,15,6,17.19,0.063,0.19,At-Risk
+Finance,Invoicing,Medium,5,8,2.16,0.008,0.86,Efficient
+Finance,Onboarding,Low,12,1,29.73,0.385,0.68,Bottleneck
+Sales,Invoicing,Medium,5,1,36.76,0.404,0.84,Bottleneck
+HR,Onboarding,Low,17,7,11.56,0.06,0.86,Efficient
+Sales,Invoicing,High,17,8,34.4,0.133,0.75,Bottleneck
+IT,Invoicing,Low,12,3,12.04,0.009,0.44,Efficient
+IT,Reporting,Medium,15,5,36.48,0.147,0.61,At-Risk
+IT,Invoicing,Medium,15,1,30.28,0.387,0.16,Bottleneck
+IT,Data Entry,Medium,6,7,32.29,0.259,0.67,At-Risk
+IT,Reporting,Medium,12,5,1.21,0.174,0.18,At-Risk
+Operations,Invoicing,High,20,8,38.53,0.186,0.69,Bottleneck
+Finance,Approval,Medium,18,8,29.2,0.001,0.23,At-Risk
+IT,Data Entry,Low,14,9,12.54,0.15,0.12,Efficient
+HR,Data Entry,Low,2,7,33.26,0.323,0.17,At-Risk
+HR,Data Entry,High,9,1,11.62,0.487,0.0,At-Risk
+HR,Reporting,High,5,3,34.97,0.424,0.72,Bottleneck
+HR,Invoicing,Medium,20,8,4.95,0.012,0.73,Efficient
+Operations,Invoicing,Medium,1,3,28.3,0.449,0.51,At-Risk
+HR,Approval,Medium,3,8,21.86,0.392,0.16,At-Risk
+IT,Approval,Low,6,1,4.31,0.39,0.08,Efficient
+Sales,Data Entry,High,5,5,10.05,0.229,0.02,At-Risk
+HR,Approval,Medium,5,4,0.99,0.199,0.17,Efficient
+Operations,Reporting,Medium,1,5,19.02,0.151,0.89,Bottleneck
+Operations,Invoicing,Medium,17,8,12.4,0.033,0.24,Efficient
+HR,Data Entry,Low,19,10,24.14,0.114,0.35,At-Risk
+Sales,Approval,Low,14,4,12.24,0.123,0.11,Efficient
+HR,Reporting,High,12,4,12.35,0.242,0.22,At-Risk
+Operations,Reporting,Low,10,3,29.86,0.374,0.52,At-Risk
+Finance,Approval,Medium,20,7,2.4,0.237,0.61,At-Risk
+IT,Invoicing,Medium,18,3,36.16,0.029,0.25,At-Risk
+Operations,Approval,Medium,11,3,34.16,0.479,0.06,Bottleneck
+HR,Data Entry,Medium,2,10,26.88,0.471,0.39,At-Risk
+IT,Approval,Medium,18,5,23.93,0.393,0.23,Bottleneck
+HR,Reporting,High,7,5,35.75,0.496,0.22,Bottleneck
+HR,Approval,Medium,15,6,7.82,0.272,0.96,At-Risk
+Finance,Invoicing,Medium,11,8,3.62,0.481,0.62,At-Risk
+IT,Onboarding,Medium,18,10,9.96,0.038,0.56,Efficient
+IT,Approval,Medium,12,6,31.89,0.183,0.42,Bottleneck
+Finance,Invoicing,High,6,1,1.87,0.113,0.43,Efficient
+Operations,Invoicing,High,20,8,23.52,0.098,0.54,At-Risk
+HR,Reporting,Medium,13,8,39.82,0.07,0.7,At-Risk
+Sales,Invoicing,Low,20,9,34.3,0.311,0.7,Bottleneck
+HR,Invoicing,Medium,16,9,21.1,0.391,0.17,Bottleneck
+HR,Invoicing,Medium,18,2,3.01,0.289,0.5,At-Risk
+Operations,Invoicing,Low,10,2,33.34,0.073,0.41,Efficient
+HR,Data Entry,Medium,8,3,24.16,0.406,0.87,Bottleneck
+Finance,Data Entry,Medium,18,1,5.04,0.318,0.63,At-Risk
+Finance,Reporting,Medium,1,4,4.21,0.194,0.53,Efficient
+IT,Approval,High,8,4,36.43,0.337,0.12,Bottleneck
+Sales,Invoicing,Low,6,9,26.93,0.13,0.61,Efficient
+HR,Approval,Low,5,9,33.26,0.173,0.12,At-Risk
+HR,Approval,High,15,9,35.22,0.459,0.34,Bottleneck
+Operations,Reporting,Medium,15,10,23.09,0.145,0.14,At-Risk
+Finance,Invoicing,Medium,2,7,20.94,0.235,0.69,At-Risk
+Sales,Invoicing,Medium,1,2,17.5,0.445,0.21,At-Risk
+IT,Onboarding,Medium,11,10,13.02,0.354,0.39,At-Risk
+Finance,Approval,High,10,5,17.67,0.031,0.9,At-Risk
+IT,Approval,High,18,4,31.07,0.074,0.2,At-Risk
+Operations,Data Entry,Medium,18,8,24.28,0.004,0.51,At-Risk
+Operations,Onboarding,Medium,17,2,35.75,0.315,0.42,Bottleneck
+HR,Data Entry,Medium,8,6,18.01,0.224,0.02,At-Risk
+Sales,Data Entry,Medium,15,5,24.48,0.067,0.79,At-Risk
+IT,Data Entry,Low,8,2,25.44,0.479,0.07,At-Risk
+Finance,Reporting,High,17,10,23.87,0.265,0.47,Bottleneck
+Operations,Reporting,Low,12,1,28.25,0.121,0.56,At-Risk
+HR,Data Entry,High,8,8,9.88,0.25,0.63,At-Risk
+HR,Onboarding,Medium,14,2,20.74,0.34,0.69,Bottleneck
+IT,Approval,Low,4,7,4.62,0.038,0.25,Efficient
+Operations,Onboarding,Medium,1,9,15.69,0.137,0.01,Efficient
+Sales,Invoicing,High,1,9,19.76,0.403,0.72,Bottleneck
+Operations,Reporting,High,19,8,26.26,0.23,0.54,Bottleneck
+IT,Approval,High,16,10,38.05,0.273,0.84,Bottleneck
+IT,Approval,Medium,14,9,24.23,0.216,0.82,Bottleneck
+Operations,Invoicing,Medium,16,2,29.87,0.022,0.84,At-Risk
+IT,Invoicing,High,5,6,20.5,0.083,0.49,At-Risk
+Operations,Data Entry,Medium,9,4,25.55,0.223,0.33,At-Risk
+Finance,Reporting,Medium,2,4,3.3,0.105,0.79,Efficient
+Operations,Reporting,Medium,18,5,10.55,0.025,0.45,Efficient
+Operations,Onboarding,High,6,3,14.79,0.422,0.18,At-Risk
+IT,Data Entry,High,9,1,19.16,0.491,0.85,Bottleneck
+IT,Data Entry,Low,1,8,2.3,0.397,0.88,At-Risk
+HR,Data Entry,High,9,5,6.03,0.427,0.47,At-Risk
+HR,Data Entry,High,16,3,11.43,0.121,0.08,Efficient
+Finance,Reporting,Low,13,10,38.88,0.48,0.39,Bottleneck
+HR,Reporting,Medium,9,7,13.59,0.098,0.8,Efficient
+Operations,Data Entry,High,13,7,19.54,0.476,0.9,Bottleneck
+IT,Onboarding,Low,9,1,8.25,0.497,0.2,Efficient
+HR,Approval,Medium,11,9,24.63,0.356,0.07,Bottleneck
+HR,Approval,Medium,4,2,11.59,0.491,0.88,At-Risk
+Finance,Onboarding,High,2,5,8.68,0.285,0.39,At-Risk
+Finance,Data Entry,High,6,5,20.9,0.13,0.54,At-Risk
+Operations,Reporting,High,14,8,0.72,0.218,0.97,Bottleneck
+IT,Approval,Medium,4,8,0.8,0.297,0.07,Efficient
+Finance,Invoicing,High,6,7,9.15,0.037,0.65,Efficient
+HR,Invoicing,High,19,7,1.95,0.311,0.07,At-Risk
+IT,Onboarding,Medium,6,6,4.77,0.491,0.38,Efficient
+IT,Data Entry,High,2,6,13.88,0.095,0.8,Efficient
+HR,Approval,Low,18,9,32.2,0.396,0.43,Bottleneck
+Finance,Data Entry,Medium,13,6,23.1,0.454,1.0,Bottleneck
+HR,Approval,Medium,9,2,20.75,0.472,0.56,At-Risk
+IT,Onboarding,Low,19,2,12.09,0.48,0.32,At-Risk
+Sales,Onboarding,Low,13,5,37.3,0.261,0.22,Bottleneck
+Sales,Invoicing,Medium,11,4,16.18,0.489,0.35,Bottleneck
+Operations,Data Entry,Medium,1,2,3.94,0.379,0.37,Efficient
+HR,Invoicing,High,7,3,24.87,0.081,0.07,At-Risk
+HR,Data Entry,Low,15,7,5.0,0.238,0.37,At-Risk
+Operations,Invoicing,Medium,1,8,14.14,0.359,0.46,Efficient
+Operations,Reporting,Medium,12,6,20.54,0.124,0.72,At-Risk
+Operations,Reporting,High,7,5,35.03,0.32,0.66,Bottleneck
+IT,Reporting,Medium,15,1,20.0,0.333,0.71,Bottleneck
+HR,Reporting,Medium,19,8,28.24,0.081,0.01,At-Risk
+IT,Approval,High,1,3,39.72,0.283,0.22,Bottleneck
+Operations,Reporting,Medium,17,6,5.69,0.386,0.66,At-Risk
+HR,Onboarding,Medium,17,3,11.35,0.249,0.48,At-Risk
+IT,Onboarding,Low,3,7,16.09,0.006,0.01,Efficient
+IT,Approval,High,12,7,17.16,0.005,0.8,Bottleneck
+Operations,Reporting,Low,6,9,16.74,0.179,0.77,Bottleneck
+HR,Reporting,High,11,5,36.35,0.463,0.55,Bottleneck
+Operations,Reporting,Medium,3,8,28.7,0.114,0.07,Efficient
+HR,Invoicing,High,8,10,24.51,0.317,0.77,Bottleneck
+Sales,Data Entry,High,14,10,12.72,0.111,0.58,Efficient
+Finance,Invoicing,High,14,8,33.04,0.161,0.78,Bottleneck
+Finance,Data Entry,Medium,10,1,38.22,0.424,0.75,Bottleneck
+Finance,Reporting,High,2,5,32.94,0.364,0.8,Bottleneck
+Operations,Reporting,Medium,14,3,0.56,0.048,0.52,Efficient
+Sales,Invoicing,Medium,9,1,25.64,0.214,0.14,At-Risk
+HR,Invoicing,Medium,3,4,2.52,0.015,0.67,Efficient
+IT,Data Entry,High,8,8,10.68,0.24,0.62,At-Risk
+HR,Onboarding,High,16,3,2.85,0.331,0.74,Bottleneck
+IT,Data Entry,High,2,10,24.35,0.059,0.17,At-Risk
+HR,Invoicing,Medium,6,2,27.62,0.144,0.19,Efficient
+Sales,Invoicing,Medium,12,9,5.02,0.199,0.89,At-Risk
+IT,Approval,High,5,10,15.66,0.46,0.75,Bottleneck
+Operations,Invoicing,Medium,2,5,18.52,0.497,0.91,Bottleneck
+HR,Approval,Low,16,7,15.08,0.022,0.76,At-Risk
+HR,Onboarding,Medium,5,2,5.28,0.381,0.6,Efficient
+IT,Data Entry,Medium,15,9,17.05,0.186,0.65,Bottleneck
+Operations,Data Entry,Medium,12,9,30.17,0.196,0.89,Bottleneck
+Operations,Approval,Medium,4,4,3.3,0.377,0.58,Efficient
+Sales,Data Entry,Low,15,4,3.67,0.459,0.63,At-Risk
+Operations,Invoicing,Low,11,6,14.51,0.475,0.16,At-Risk
+Operations,Reporting,High,16,10,37.7,0.289,0.47,Bottleneck
+Operations,Approval,Medium,6,10,26.91,0.179,0.72,Bottleneck
+Finance,Data Entry,Medium,14,10,27.31,0.394,0.27,Bottleneck
+Sales,Approval,Medium,18,6,14.8,0.126,0.2,Efficient
+HR,Approval,Medium,12,1,23.95,0.282,0.31,Bottleneck
+IT,Reporting,High,11,9,0.9,0.179,0.24,At-Risk
+HR,Invoicing,High,13,2,25.63,0.328,0.21,Bottleneck
+Sales,Approval,Low,11,5,36.57,0.12,0.42,At-Risk
+IT,Data Entry,Medium,16,9,24.7,0.096,0.91,At-Risk
+Sales,Onboarding,High,15,4,35.01,0.459,0.51,Bottleneck
+Operations,Approval,High,15,3,29.1,0.051,0.19,At-Risk
+IT,Approval,Medium,4,7,5.26,0.253,0.08,Efficient
+Operations,Reporting,Medium,11,6,36.15,0.11,0.7,At-Risk
+HR,Invoicing,Low,19,8,3.12,0.019,0.38,Efficient
+HR,Onboarding,High,15,3,21.59,0.018,0.82,Bottleneck
+IT,Data Entry,Medium,4,5,6.11,0.088,0.66,Efficient
+IT,Onboarding,High,13,10,0.96,0.433,0.8,Bottleneck
+Sales,Data Entry,Medium,19,4,17.17,0.141,0.27,At-Risk
+Sales,Invoicing,Medium,2,4,12.15,0.475,0.69,Efficient
+Operations,Data Entry,Medium,14,4,19.7,0.291,0.26,Bottleneck
+IT,Reporting,Medium,4,10,23.3,0.218,0.94,Bottleneck
+HR,Reporting,Low,16,8,2.23,0.29,0.64,At-Risk
+Sales,Reporting,Medium,20,6,5.36,0.258,0.32,At-Risk
+Sales,Reporting,Low,14,3,22.57,0.379,0.27,Bottleneck
+HR,Onboarding,High,15,10,14.06,0.141,0.19,Efficient
+Sales,Invoicing,Medium,3,5,29.3,0.177,0.69,At-Risk
+Operations,Data Entry,Low,8,6,26.27,0.447,0.22,At-Risk
+IT,Data Entry,High,16,5,33.9,0.473,0.6,Bottleneck
+HR,Reporting,High,10,6,27.85,0.446,0.26,Bottleneck
+IT,Reporting,High,4,8,17.48,0.21,0.66,Bottleneck
+Sales,Approval,High,18,7,27.08,0.39,0.81,Bottleneck
+Sales,Invoicing,Low,2,5,11.38,0.238,0.78,At-Risk
+HR,Onboarding,Medium,17,10,12.6,0.249,0.76,At-Risk
+Operations,Data Entry,High,13,6,31.66,0.102,0.19,At-Risk
+Finance,Approval,Medium,4,4,18.13,0.296,0.09,At-Risk
+HR,Approval,Low,11,9,32.04,0.093,0.7,At-Risk
+Finance,Data Entry,High,7,4,32.99,0.166,0.37,Bottleneck
+Finance,Onboarding,Medium,12,1,34.37,0.428,0.43,Bottleneck
+Operations,Approval,Medium,10,7,36.71,0.104,0.03,Efficient
+Finance,Approval,Medium,7,7,17.52,0.036,0.26,Efficient
+Finance,Invoicing,Medium,13,4,13.1,0.035,0.03,Efficient
+Operations,Onboarding,Medium,7,3,23.5,0.47,0.88,Bottleneck
+Finance,Approval,Low,17,8,15.16,0.253,0.24,Bottleneck
+Finance,Onboarding,High,10,5,24.24,0.205,0.56,Bottleneck
+Finance,Data Entry,Medium,10,10,28.37,0.405,0.04,At-Risk
+HR,Reporting,Low,4,7,27.69,0.418,0.67,At-Risk
+HR,Approval,High,20,4,15.29,0.166,0.32,Bottleneck
+HR,Invoicing,High,4,4,7.09,0.347,0.9,At-Risk
+Operations,Data Entry,High,7,8,17.51,0.386,0.89,Bottleneck
+Sales,Onboarding,High,1,8,6.13,0.327,0.33,At-Risk
+Finance,Data Entry,Medium,12,2,35.66,0.076,0.9,At-Risk
+Finance,Approval,Medium,13,2,14.16,0.438,1.0,At-Risk
+Operations,Onboarding,Low,10,3,6.6,0.27,0.83,At-Risk
+Finance,Reporting,Medium,15,3,1.51,0.141,0.84,Efficient
+HR,Data Entry,Medium,13,1,26.01,0.213,0.25,Bottleneck
+Sales,Approval,Medium,9,3,25.66,0.019,0.58,Efficient
+IT,Invoicing,High,9,6,13.95,0.064,0.07,Efficient
+Finance,Onboarding,Medium,15,8,3.33,0.383,0.09,At-Risk
+HR,Data Entry,Low,10,10,16.68,0.0,1.0,At-Risk
+IT,Data Entry,Medium,10,6,12.79,0.208,0.33,Efficient
+Sales,Reporting,Medium,8,5,27.25,0.261,0.75,Bottleneck
+IT,Reporting,Low,16,4,24.43,0.027,0.81,At-Risk
+HR,Invoicing,High,17,3,14.9,0.487,0.86,Bottleneck
+IT,Invoicing,Medium,5,4,9.11,0.113,1.0,Efficient
+Operations,Approval,Medium,4,7,39.53,0.152,0.24,At-Risk
+IT,Approval,Medium,18,1,18.43,0.152,0.04,Bottleneck
+Finance,Invoicing,High,19,7,27.69,0.115,0.41,At-Risk
+Finance,Invoicing,Medium,4,1,6.05,0.001,0.13,Efficient
+Operations,Onboarding,Medium,7,2,19.68,0.365,0.02,At-Risk
+HR,Reporting,Medium,10,4,1.59,0.483,0.36,Efficient
+Finance,Approval,Medium,18,1,20.47,0.112,0.78,At-Risk
+Sales,Reporting,High,19,9,38.58,0.332,0.57,Bottleneck
+Finance,Reporting,High,4,6,15.68,0.371,0.31,Bottleneck
+Finance,Invoicing,Medium,10,1,2.04,0.424,0.65,Efficient
+HR,Onboarding,High,1,1,1.72,0.211,0.23,At-Risk
+IT,Data Entry,High,18,6,15.83,0.151,0.01,Bottleneck
+Finance,Onboarding,High,5,4,6.82,0.163,0.76,At-Risk
+Operations,Onboarding,High,15,4,1.42,0.356,0.62,At-Risk
+IT,Reporting,Medium,17,6,30.37,0.408,0.76,Bottleneck
+Sales,Onboarding,Medium,3,7,18.61,0.091,0.04,Efficient
+HR,Approval,Medium,12,9,11.93,0.185,0.84,At-Risk
+Sales,Reporting,High,2,10,36.05,0.451,0.62,Bottleneck
+IT,Approval,Low,1,5,5.09,0.403,0.56,Efficient
+IT,Data Entry,High,17,9,38.26,0.492,0.62,Bottleneck
+IT,Reporting,High,16,4,12.9,0.377,0.86,Bottleneck
+Sales,Data Entry,Low,5,10,35.59,0.197,0.59,At-Risk
+IT,Reporting,High,15,2,24.32,0.295,0.58,Bottleneck
+Sales,Invoicing,Low,3,3,33.15,0.331,0.99,Bottleneck
+IT,Onboarding,Medium,7,1,39.37,0.039,0.76,At-Risk
+Operations,Invoicing,High,11,6,11.89,0.272,0.44,At-Risk
+IT,Data Entry,Low,10,6,38.46,0.355,0.71,Bottleneck
+Sales,Onboarding,High,9,1,15.88,0.084,0.39,At-Risk
+Finance,Reporting,High,14,3,15.73,0.39,0.23,Bottleneck
+IT,Onboarding,Medium,13,5,13.95,0.292,0.6,At-Risk
+Finance,Approval,Low,2,3,21.89,0.476,0.93,Bottleneck
+Operations,Onboarding,Medium,3,10,6.59,0.021,0.93,Efficient
+HR,Approval,Medium,7,3,22.37,0.133,0.34,Efficient
+Operations,Onboarding,High,18,10,21.9,0.301,0.53,Bottleneck
+IT,Approval,Medium,3,3,30.6,0.148,0.21,Efficient
+Finance,Data Entry,Medium,10,5,33.43,0.357,1.0,Bottleneck
+Finance,Invoicing,Medium,7,5,17.9,0.38,0.98,Bottleneck
+Sales,Reporting,Medium,9,4,12.44,0.051,0.65,Efficient
+Finance,Onboarding,High,17,1,10.74,0.257,0.8,Bottleneck
+Sales,Invoicing,Low,11,5,8.19,0.254,0.72,At-Risk
+HR,Reporting,High,7,10,2.78,0.185,0.59,At-Risk
+IT,Reporting,Medium,14,5,14.03,0.466,0.05,At-Risk
+Sales,Approval,High,19,4,11.17,0.414,0.45,At-Risk
+HR,Data Entry,Medium,4,6,38.67,0.349,0.67,At-Risk
+Finance,Data Entry,Medium,6,10,22.53,0.357,0.68,At-Risk
+Finance,Invoicing,High,10,4,14.22,0.231,0.37,At-Risk
+HR,Data Entry,Low,7,7,23.43,0.46,0.94,Bottleneck
+Finance,Onboarding,High,13,7,6.0,0.347,0.17,At-Risk
+HR,Data Entry,Medium,14,2,18.04,0.364,0.5,Bottleneck
+Sales,Invoicing,Low,4,3,25.24,0.431,0.69,At-Risk
+Sales,Data Entry,Medium,8,1,19.81,0.137,0.7,Efficient
+HR,Onboarding,High,5,8,16.37,0.404,0.65,Bottleneck
+Sales,Approval,Low,1,9,39.76,0.098,0.28,Efficient
+Sales,Invoicing,Medium,4,4,35.27,0.173,0.16,At-Risk
+Sales,Approval,Medium,3,6,25.12,0.168,0.64,At-Risk
+Operations,Approval,Medium,9,9,22.99,0.489,0.6,At-Risk
+IT,Approval,Low,8,6,25.02,0.428,0.18,At-Risk
+Finance,Reporting,High,1,9,8.45,0.351,0.71,At-Risk
+Operations,Reporting,High,6,4,16.11,0.364,0.46,Bottleneck
+Sales,Approval,High,9,8,2.06,0.281,0.67,At-Risk
+HR,Invoicing,High,7,9,19.28,0.474,0.84,Bottleneck
+Sales,Onboarding,Low,4,4,21.95,0.248,0.17,At-Risk
+IT,Onboarding,High,13,5,9.5,0.19,0.02,At-Risk
+Sales,Data Entry,Low,17,8,38.58,0.082,0.78,At-Risk
+HR,Invoicing,Low,2,10,36.42,0.393,0.61,At-Risk
+IT,Reporting,Medium,5,6,29.02,0.367,0.7,At-Risk
+Sales,Approval,Medium,12,7,21.57,0.192,0.84,Bottleneck
+IT,Data Entry,High,8,3,34.86,0.013,0.8,At-Risk
+Finance,Onboarding,Medium,6,7,5.66,0.419,0.96,At-Risk
+Finance,Reporting,Medium,8,8,31.73,0.006,0.54,Efficient
+Sales,Reporting,Medium,18,10,5.43,0.352,0.49,At-Risk
+IT,Approval,High,3,6,31.87,0.485,0.4,Bottleneck
+HR,Onboarding,Medium,12,10,11.39,0.219,0.15,At-Risk
+Sales,Invoicing,Medium,3,9,35.15,0.117,0.57,Efficient
+Finance,Reporting,Low,6,6,37.79,0.352,0.28,At-Risk
+Finance,Approval,High,2,9,6.38,0.409,0.92,At-Risk
+Sales,Invoicing,Medium,12,4,18.78,0.273,0.58,Bottleneck
+IT,Onboarding,Medium,2,8,39.25,0.484,0.59,At-Risk
+Finance,Reporting,Low,6,4,19.59,0.026,0.35,Efficient
+IT,Invoicing,Medium,17,2,34.61,0.252,0.05,Bottleneck
+Finance,Invoicing,Medium,3,10,23.75,0.359,0.03,At-Risk
+Finance,Invoicing,Medium,2,9,15.33,0.431,0.42,At-Risk
+Operations,Reporting,High,20,5,11.79,0.09,0.08,Efficient
+Finance,Reporting,Low,8,4,8.53,0.4,0.61,Efficient
+HR,Data Entry,Medium,12,2,30.59,0.276,0.88,Bottleneck
+Sales,Onboarding,High,4,1,15.77,0.198,0.88,Bottleneck
+Sales,Approval,Medium,5,7,20.7,0.066,0.66,Efficient
+IT,Invoicing,Medium,13,6,19.95,0.433,0.21,Bottleneck
+Finance,Data Entry,Medium,15,2,23.3,0.079,0.86,At-Risk
+HR,Approval,Medium,16,8,34.69,0.155,0.89,Bottleneck
+IT,Data Entry,High,10,4,39.24,0.145,0.2,At-Risk
+Operations,Reporting,Medium,16,8,16.6,0.436,0.74,Bottleneck
+IT,Invoicing,High,12,7,33.19,0.336,0.29,Bottleneck
+IT,Approval,Medium,17,5,30.7,0.398,0.8,Bottleneck
+Finance,Approval,Medium,16,10,23.15,0.125,1.0,At-Risk
+Operations,Approval,Low,12,10,38.26,0.312,0.03,Bottleneck
+IT,Approval,Medium,8,8,8.42,0.286,0.9,At-Risk
+HR,Approval,Medium,20,9,4.82,0.416,0.62,At-Risk
+HR,Data Entry,High,3,5,34.23,0.453,0.97,Bottleneck
+Sales,Invoicing,Medium,16,10,17.85,0.006,0.47,At-Risk
+Operations,Reporting,High,13,5,33.96,0.337,0.85,Bottleneck
+Operations,Reporting,Low,19,2,35.78,0.026,0.06,At-Risk
+Sales,Reporting,High,8,5,2.97,0.274,0.34,At-Risk
+IT,Reporting,High,5,3,35.4,0.144,0.07,At-Risk
+Operations,Data Entry,High,20,7,18.21,0.153,0.98,Bottleneck
+HR,Onboarding,High,8,10,20.66,0.176,0.82,Bottleneck
+HR,Invoicing,High,12,5,25.25,0.311,0.85,Bottleneck
+Finance,Approval,Medium,1,8,37.09,0.167,0.94,Bottleneck
+Operations,Onboarding,Low,20,1,1.26,0.366,0.09,At-Risk
+IT,Reporting,Low,6,3,19.34,0.202,0.39,At-Risk
+Sales,Onboarding,High,18,3,27.67,0.034,0.07,At-Risk
+Sales,Invoicing,Medium,8,9,29.05,0.392,0.21,At-Risk
+IT,Approval,High,7,5,27.86,0.143,0.23,At-Risk
+Finance,Approval,Medium,1,9,5.81,0.216,0.47,Efficient
+Sales,Invoicing,Low,16,9,12.33,0.343,0.27,At-Risk
+Operations,Invoicing,Low,12,1,14.67,0.166,0.1,At-Risk
+Finance,Reporting,Medium,6,2,32.28,0.028,0.17,Efficient
+Operations,Approval,Medium,20,5,11.51,0.187,0.15,At-Risk
+HR,Onboarding,Medium,2,4,8.82,0.472,0.97,At-Risk
+Finance,Data Entry,Medium,14,10,38.32,0.321,0.76,Bottleneck
+Sales,Data Entry,Low,4,9,0.85,0.336,0.97,At-Risk
+Finance,Invoicing,Medium,1,7,39.91,0.316,0.44,At-Risk
+Finance,Reporting,Medium,18,6,27.23,0.099,0.28,At-Risk
+Finance,Data Entry,High,13,7,33.22,0.209,0.8,Bottleneck
+Finance,Approval,Medium,2,1,12.14,0.375,0.33,Efficient
+Operations,Invoicing,Medium,9,1,1.07,0.051,0.3,Efficient
+HR,Onboarding,Low,2,8,29.65,0.139,0.23,Efficient
+IT,Invoicing,Low,9,2,33.45,0.138,0.13,Efficient
+Finance,Onboarding,Medium,1,10,29.75,0.216,0.26,At-Risk
+Sales,Invoicing,Medium,11,9,6.14,0.49,0.36,At-Risk
+Finance,Invoicing,Medium,3,7,30.26,0.034,0.67,Efficient
+Sales,Invoicing,Medium,20,6,30.87,0.259,0.06,Bottleneck
+Operations,Onboarding,Medium,4,1,26.51,0.09,0.21,Efficient
+Sales,Onboarding,High,18,1,30.76,0.485,0.81,Bottleneck
+IT,Invoicing,High,6,2,33.91,0.057,0.15,At-Risk
+HR,Data Entry,Low,3,6,24.74,0.202,0.34,At-Risk
+Sales,Reporting,Medium,11,6,4.0,0.369,0.86,At-Risk
+Sales,Reporting,Low,15,2,19.76,0.352,0.15,Bottleneck
+HR,Reporting,Medium,5,1,3.57,0.211,0.08,Efficient
+IT,Onboarding,High,20,10,16.6,0.173,0.48,Bottleneck
+Finance,Onboarding,Low,10,5,16.58,0.199,0.3,At-Risk
+Sales,Data Entry,Medium,12,5,3.11,0.132,0.56,Efficient
+HR,Reporting,Medium,15,2,14.28,0.103,0.8,Efficient
+Operations,Reporting,High,17,6,4.88,0.242,0.14,At-Risk
+HR,Invoicing,Medium,10,9,32.43,0.134,0.58,Efficient
+Operations,Onboarding,Low,6,2,37.93,0.144,0.51,Efficient
+IT,Reporting,Medium,18,10,3.36,0.328,0.14,At-Risk
+Finance,Data Entry,Medium,13,2,38.23,0.484,0.62,Bottleneck
+HR,Data Entry,Low,3,3,21.14,0.302,0.27,At-Risk
+Sales,Reporting,Medium,10,7,12.33,0.038,0.49,Efficient
+IT,Onboarding,Low,14,6,3.54,0.038,0.08,Efficient
+HR,Data Entry,Low,6,8,20.27,0.476,0.46,At-Risk
+Sales,Invoicing,Medium,3,8,31.88,0.149,0.31,Efficient
+HR,Data Entry,Low,16,6,28.43,0.046,0.82,At-Risk
+Operations,Approval,Medium,7,10,2.48,0.3,0.06,Efficient
+HR,Approval,Medium,20,3,3.38,0.312,0.42,At-Risk
+HR,Onboarding,High,14,3,16.41,0.324,0.46,Bottleneck
+HR,Reporting,Medium,9,1,12.16,0.134,0.73,Efficient
